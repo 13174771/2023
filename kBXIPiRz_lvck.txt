@@ -312,3 +312,4 @@
 {"sourceName":"100号仓库","sourceUrl":"https://agit.ai/lzk23559/TVRule/raw/branch/master/local_repo.json"}
 ]
 }
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
