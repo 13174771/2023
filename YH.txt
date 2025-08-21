@@ -1230,3 +1230,4 @@ SHOWCASE MOVIES,P2p://ns1.hellotvvod.com:9906/ac953e925b0d40f1903b2c1f4b22159a
 EYE TV戏剧台,P2p://ns1.hellotvvod.com:9906/e05f89e6a9c847618fe2c7e10990fb0b
 爱尔达影剧台,P2p://ns1.hellotvvod.com:9906/8522c356cc874c08ac5a99c4651f6e56
 亚洲剧台,P2p://ns1.hellotvvod.com:9906/db59c8070b3f45789ebc65837d39c67c
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
