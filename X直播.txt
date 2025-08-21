@@ -1006,3 +1006,4 @@ $高清1080P
 
 🕹丨哔哩哔哩,#genre#
 测试,https://d1--ov-gotcha07.bilivideo.com/live-bvc/568756/live_39954026_5823846_1500.flv?expires=1664738406&len=0&oi=3664182337&pt=web&qn=0&trid=1000fece53b6f2364799b4e56ec34bbea128&sigparams=cdn,expires,len,oi,pt,qn,trid&cdn=ov-gotcha07&sign=81d128c1406f799302d55e70e77105c3&sk=a0c25008b398b32a5c516910050c7278&p2p_type=0&src=57345&sl=1&free_type=0&pp=rtmp&machinezone=jd&source=onetier&site=a9811ceb5e8ca6404cc8035d1fd2352e&order=1
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
