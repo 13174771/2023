@@ -382,3 +382,5 @@ WeatherNews,https://movie.mcas.jp/mcas/smil:wn1.smil/master.m3u8
 蜻蜓FM席亚洲,https://pili-live-hls.zhibo.qingting.fm/qingting-zhibo/prod_100103516_222cd640-4905-11eb-980a-416edf274171.m3u8?format=ts
 蜻蜓FM胡诌施佬,https://pili-live-hls.zhibo.qingting.fm/qingting-zhibo/prod_100149599_3d716780-bed0-11ec-97df-abed72fda049.m3u8?format=ts
 微博-观察者网,https://plwb20.live.weibo.com/alicdn/4748084778897722_wb720avc.m3u8
+
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
