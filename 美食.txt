@@ -329,3 +329,4 @@
   "wallpaper": "http://maoyingshi.cc/api.php",
   "spider": "https://agit.ai/376242575/zzh/raw/branch/master/jar/教育﹠教程.jar"
 }
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
