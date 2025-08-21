@@ -1375,3 +1375,4 @@
   "wallpaper": "https://tool.weetai.cn/api/images/05.png",
   "spider": "https://gitee.com/hnryzzh/zzh/raw/master/jar/影视.jar"
 }
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
