@@ -3106,3 +3106,5 @@ ELEVEN 2,http://198.16.64.10:8278/bsfuji_japan/playlist.m3u8?tid=MEFE16419042164
 82,http://www.336699.live:1935/blockfour/4gtv-4gtv082.stream/playlist.m3u8
 83,http://www.336699.live:1935/blockfour/4gtv-4gtv083.stream/playlist.m3u8
 101,http://www.336699.live:1935/blockfour/4gtv-4gtv101.stream/playlist.m3u8
+
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
